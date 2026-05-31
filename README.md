@@ -129,7 +129,7 @@ npm run build
 netlify deploy --prod --dir=dist
 ```
 
-**Live URL**: [Your Netlify URL](https://task-manager-app.netlify.app)
+**Live URL**: [Your Netlify URL](https://task-manager-app-ciyakj.netlify.app)
 
 ### Backend Deployment (Railway or Render)
 
