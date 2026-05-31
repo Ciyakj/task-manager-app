@@ -163,6 +163,15 @@ SECRET_KEY=your-production-secret-key
 4. **Token Expiry**: JWT tokens expire after 7 days
 5. **No Email Verification**: Registration creates account immediately
 
+## 🌐 Live Deployment
+
+**Frontend**: https://task-manager-app-ciyakj.netlify.app  
+**Backend API**: https://task-manager-app-production-add5.up.railway.app
+
+### Deployment Info
+- **Frontend**: Hosted on Netlify (auto-deploys from GitHub)
+- **Backend**: Hosted on Railway (auto-deploys from GitHub, root directory: `backend`)
+
 ## 🧪 Testing the App
 
 1. **Register**: Create a new account with email and password
